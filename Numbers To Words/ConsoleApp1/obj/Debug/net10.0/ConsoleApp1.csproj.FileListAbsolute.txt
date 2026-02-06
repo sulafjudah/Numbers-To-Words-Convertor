@@ -1,0 +1,14 @@
+s:\PROJECTS\New folder\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+s:\PROJECTS\New folder\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+s:\PROJECTS\New folder\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+s:\PROJECTS\New folder\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+s:\PROJECTS\New folder\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+s:\PROJECTS\New folder\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+s:\PROJECTS\New folder\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+s:\PROJECTS\New folder\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+s:\PROJECTS\New folder\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+s:\PROJECTS\New folder\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+s:\PROJECTS\New folder\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+s:\PROJECTS\New folder\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+s:\PROJECTS\New folder\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+s:\PROJECTS\New folder\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
